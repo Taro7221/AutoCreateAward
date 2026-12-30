@@ -1,0 +1,118 @@
+.App {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.App-header {
+  background: linear-gradient(135deg, #4b63ce);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.App-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 2.5em;
+  font-weight: 600;
+}
+
+.App-header p {
+  margin: 0;
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+main {
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.App-footer {
+  background-color: #001529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.App-footer p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* 自定義卡片樣式 */
+.ant-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* 步驟條樣式 */
+.ant-steps .ant-steps-item-finish .ant-steps-item-icon {
+  background-color: #52c41a;
+  border-color: #52c41a;
+}
+
+.ant-steps .ant-steps-item-process .ant-steps-item-icon {
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+/* 表格樣式 */
+.ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+/* 按鈕樣式 */
+.ant-btn-primary {
+  background: linear-gradient(135deg, #667eea);
+  border: none;
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+  background: linear-gradient(135deg, #5a6fd8);
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  .App-header h1 {
+    font-size: 2em;
+  }
+  
+  .App-header p {
+    font-size: 1em;
+  }
+  
+  .ant-col {
+    margin-bottom: 16px;
+  }
+}
+
+/* 載入動畫 */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.loading-container .ant-spin {
+  margin-bottom: 16px;
+}
+
+/* 警告框樣式 */
+.ant-alert {
+  border-radius: 6px;
+}
+
+/* 模態框樣式 */
+.ant-modal-header {
+  background: linear-gradient(135deg, #667eea);
+}
+
+.ant-modal-title {
+  color: white !important;
+}
